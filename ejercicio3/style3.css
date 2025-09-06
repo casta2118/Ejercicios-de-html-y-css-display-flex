@@ -1,0 +1,25 @@
+/* Contenedor principal */
+.container {
+  display: flex;         /* Activa flexbox */
+  flex-wrap: wrap;       /* Permite que los items bajen a otra fila */
+  gap: 15px;             /* Espacio entre items */
+  background-color: rgb(72, 78, 72);
+  margin: 10px;
+  padding: 10px;
+  border: 2px solid green;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: darkgreen;
+}
+
+/* Estilos para cada ítem */
+.item {
+  background-color: lightgreen;
+  border: 1px solid darkgreen;
+  padding: 20px;
+  width: 80px;
+  text-align: center;
+  border-radius: 5px;
+}
